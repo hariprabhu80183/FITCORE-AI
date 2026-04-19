@@ -1,0 +1,48 @@
+{
+  "name": "FitCore AI — Recomp Tracker",
+  "short_name": "FitCore AI",
+  "description": "AI-powered 90-day body recomposition tracker with Claude AI coach, progressive overload, Indian food database, and offline support.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "orientation": "portrait-primary",
+  "categories": ["fitness", "health", "lifestyle"],
+  "icons": [
+    {
+      "src": "https://placehold.co/192x192/f97316/0d1117?text=FC",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://placehold.co/512x512/f97316/0d1117?text=FC",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://placehold.co/390x844/0d1117/f97316?text=FitCore+AI",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Log Meals",
+      "short_name": "Meals",
+      "url": "/?tab=meals",
+      "description": "Quickly log today's meals"
+    },
+    {
+      "name": "Gym Logger",
+      "short_name": "Gym",
+      "url": "/?tab=gym",
+      "description": "Log your workout"
+    }
+  ],
+  "prefer_related_applications": false
+}
